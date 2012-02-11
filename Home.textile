@@ -1,9 +1,11 @@
 **Welcome to the cucumbumbler wiki!**
 
-'**Feature: Manual test execution of Cucumber feature files**
+<pre><code>
+**Feature: Manual test execution of Cucumber feature files**
       As a test manager maintaining automated and manual usage scenarios
       I'd like to maintain one set of test definitions/requirements for each
-      So that I can manage a test suite consisting of manual and automated tests in the same process methodology'
+      So that I can manage a test suite consisting of manual and automated tests in the same process methodology
+</code></pre>
 
 All agile projects should have testing in each of the 4 testing quadrants. One of these quadrants is the home of manual and exploratory tests. Traditional test case management systems will hold test plans which consist of steps to execute manually where one can mark the test as having passed or failed. When we use a BDD tool like Cucumber we'd like to have our requirements, documentation and tests that prove them to be the same thing. Cucumbumbler is the tool for you as it allows you to store all of your tests in exactly one place: your feature files. 
 ***
