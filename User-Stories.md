@@ -4,6 +4,12 @@ This page contains the specifications of Cucumbumbler expressed as user stories.
 **As a tester I want to be able to run a single feature file**
 Done?
 
+**As a tester I'd like to be able to pause at each scenario statement and prompt user to run scenario or just run all scenarios**
+Done?
+
+**As a tester I'd like to be able to acknowledge pass/fail criteria of each step in a scenario**
+Done?
+
 **As a tester I want to be able to run cucumbumbler against all cucumber.feature files in the features folder**
 Done?
 
@@ -17,12 +23,6 @@ Done?
 Done?
 
 **As a tester I'd like a given test run to be automatically associated with the git sha of the project git context**
-Done?
-
-**As a tester I'd like to be able to pause at each scenario statement and prompt user to run scenario or just run all scenarios**
-Done?
-
-**As a tester I'd like to be able to acknowledge pass/fail criteria of each step in a scenario**
 Done?
 
 **As a tester encountering a table I'd like to consider each row in the table to be a test step**
