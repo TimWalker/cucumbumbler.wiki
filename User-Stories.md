@@ -1,10 +1,10 @@
 ## Cucumbumbler Specifications
 This page contains the specifications of Cucumbumbler expressed as user stories. This is also the backlog of development of Cucumbumbler and will be used to drive the creation of the Cucumbumbler tool. 
 
-****As a tester I want to be able to run a single feature file
+**As a tester I want to be able to run a single feature file
 Done?
 
-****As a tester I want to be able to run cucumbumbler against all cucumber.feature files in the features folder 
+**As a tester I want to be able to run cucumbumbler against all cucumber.feature files in the features folder 
 Done?
 
 ****As a tester I want to be able to run feature files with given tags
