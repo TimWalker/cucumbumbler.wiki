@@ -37,14 +37,11 @@ And I fill in user with "Bees"                                Pass? [Y, N]  Y
 And I fill in password with "Knees"                           Pass? [Y, N]  Y
 And I press LOGIN.                                            Pass? [Y, N]  Y
 Then I should see "Log Out"                                   Pass? [Y, N]  Y
-
 TEST COMPLETED  
-  1 scenario, 5 steps passed, 0 steps failed
-  TEST PASSED
-
+1 scenario, 5 steps passed, 0 steps failed
+TEST PASSED
 Post results to Rally? Y
-   Results have been posted to Rally TC1234 User can login
-
+Results have been posted to Rally TC1234 User can login
 Done.
 </code></pre>
 
