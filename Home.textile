@@ -14,7 +14,7 @@ Example
 Please consider the following Feature file named both.feature:
 
 <pre><code>
-@manual
+@manual @rally_tc1234
 Scenario: Manual test a login page
    Given I go to the log in page
    And I fill in user with "Bees"
@@ -35,9 +35,11 @@ And I fill in user with "Bees"                                Pass? [Y, N]  Y
 And I fill in password with "Knees"                           Pass? [Y, N]  Y
 And I press LOGIN.                                            Pass? [Y, N]  Y
 Then I should see "Log Out"                                   Pass? [Y, N]  Y
-TEST COMPLETE 
-1 scenario, 5 steps passed, 0 steps failed
-TEST PASSED
+
+***TEST COMPLETE*** 
+  1 scenario, 5 steps passed, 0 steps failed
+  TEST PASSED
+
 Post results to Rally? Y
-Results posted to Rally TC1234 User can login
+   Results have been posted to Rally TC1234 User can login
 </code></pre>
