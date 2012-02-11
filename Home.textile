@@ -46,9 +46,11 @@ Done.
 </code></pre>
 
 The tags explained.
-@manual                  Tells cucumbumbler that this is a manual test
-@automatable             Is used as input to cucumber that it is supported as an automatable test
+@manual                  Tells cucumbumbler that this is a manual scenario
+@automatable             Is used as input to cucumber that it is supported as an automatable scenario
 @rally_tc1234            Tells cucumbumbler to auomatically post results to rally as Test Case #1234
+
+Note that the @manual and @automatable are completely optional and only provided so that tools which interact with your feature files, such as cucumber can explicitly run tests that are @manual, @automatable, or both. 
 
 Please see the "User Story Page":https://github.com/TimWalker/cucumbumbler/wiki/User-Stories for a description of rest of  cucumbumbler. 
 
