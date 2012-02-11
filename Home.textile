@@ -49,6 +49,6 @@ The tags
 @automatable             Is used as input to cucumber that it is supported as an automatable test
 @rally_tc1234            Tells cucumbumbler to auomatically post results to rally as Test Case #1234
 
-Please see the "User Story Page":https://github.com/TimWalker/cucumbumbler/wiki/UserStories for a description of rest of  cucumbumbler. 
+Please see the "User Story Page":https://github.com/TimWalker/cucumbumbler/wiki/User-Stories for a description of rest of  cucumbumbler. 
 
 Happy Cuking!
