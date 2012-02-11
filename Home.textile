@@ -1,10 +1,10 @@
 **Welcome to the cucumbumbler wiki!**
 
 <pre><code>
-Feature: Manual test execution of Cucumber feature files**
-      As a test manager maintaining automated and manual usage scenarios
-      I'd like to maintain one set of test definitions/requirements for each
-      So that I can manage a test suite consisting of manual and automated tests in the same process methodology
+          Feature: Manual test execution of Cucumber feature files
+            As an agile test manager maintaining automated and manual usage scenarios
+            I'd like to maintain one set of test definitions/requirements
+            So that I can manage a test suite consisting of manual and automated tests in the same process methodology
 </code></pre>
 
 Introduction
@@ -14,7 +14,7 @@ Example
 Please consider the following Feature file named both.feature:
 
 <pre><code>
-@manual @rally_tc1234
+@manual @rally_tc1234 @automatable
 Scenario: Manual test a login page
    Given I go to the log in page
    And I fill in user with "Bees"
@@ -43,3 +43,8 @@ Then I should see "Log Out"                                   Pass? [Y, N]  Y
 Post results to Rally? Y
    Results have been posted to Rally TC1234 User can login
 </code></pre>
+
+The tags
+@manual                  Tells cucumbumbler that this is a manual test
+@automatable             Is used as input to cucumber that it is supported as an automatable test
+#rally_tc1234            Tells cucumbumbler to auomatically post results to rally as Test Case #1234
