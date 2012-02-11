@@ -44,6 +44,8 @@ TEST COMPLETED
 
 Post results to Rally? Y
    Results have been posted to Rally TC1234 User can login
+
+Done.
 </code></pre>
 
 The tags explained.
