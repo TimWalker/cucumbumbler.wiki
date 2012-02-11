@@ -10,7 +10,7 @@
 Introduction.
 All agile projects should have testing in each of the 4 testing quadrants. One of these quadrants is the home of manual and exploratory tests. Traditional test case management systems will hold test plans which consist of steps to execute manually where one can mark the test as having passed or failed. When we use a BDD tool like Cucumber we'd like to have our requirements, documentation and tests that prove them to be the same thing. Cucumbumbler is the tool for you as it allows you to store all of your tests in exactly one place: your feature files. 
 
-The agile testing quadrants is explained by Lisa Crispin "here":http://lisacrispin.com/wordpress/2011/11/08/using-the-agile-testing-quadrants/
+The agile testing quadrants is explained by Lisa Crispin "here":http://lisacrispin.com/wordpress/2011/11/08/using-the-agile-testing-quadrants/ .
 
 Cucumbumbler augments your agile processes in many ways, allowing behavior driven development to be used to specify all requirements of your system in a consistent fashion and in a way that allows you to maintain all of your requirements as executable specifications in a single place.  
 
