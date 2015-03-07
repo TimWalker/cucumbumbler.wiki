@@ -1,6 +1,6 @@
 **Welcome to the cucumbumbler wiki!**
 
-Cucumbumbler wraps your Cucumber feature files in a "virtual" organization that allows them to "Generate a Book" that is actually backed by live automation and manual testing. Cucumbumbler can drive manual and exploratory testing from any set of Cucumber features and can store results in traditional testing tools. 
+Cucumbumbler wraps your Cucumber feature files in a way that allows them to "Generate a Book" that is actually backed by live automation and manual testing. Cucumbumbler can drive manual and exploratory testing from any set of Cucumber features and can store results in traditional testing tools. 
 
 Cucumbumbler augments your agile processes in many ways, allowing Specification by Example (Behavior Driven Development, ATDD) to be used to specify all requirements of your system in a single, clear and consistent fashion available to all stakeholders. Truly "The Book of Your System". 
 
