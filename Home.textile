@@ -1,9 +1,10 @@
 **Welcome to the cucumbumbler wiki!**
-Cucumbumbler augments your agile processes in many ways, allowing behavior driven development to be used to specify all requirements of your system in a consistent fashion and in a way that allows you to maintain them in a single place.  
+Cucumbumbler wraps your Cucumber feature files in an organization that allows them to "Create a Book" that is
+actually backed by live automation and manual testing. Cucumbumbler augments your agile processes in many ways, allowing Specification by Example (Behavior Driven Development, ATDD) to be used to specify all requirements of your system in a single, clear and consistent fashion available to all stakeholders. 
 
-This allows Cucumbumbler to produce an output that create "The Book of Your Organization of Project", that has
-the added benefit of providing a current status, and interacting with the system manually: exploratory or scripted
-or completely automated. 
+Cucumbumbler allows you organize them in a rolled-up, single source of truth, that is always accurate and current as backed by the automated and manual testing required to "back" that state. 
+
+This combination allows Cucumbumbler to produce an output that create "The Book of Your Organization of Project", that has the added benefit of providing a current status, and interacting with the system manually: exploratory or scripted or completely automated. 
 
 Example.
 Please consider the following Feature file named both.feature:
@@ -22,7 +23,7 @@ When I run this feature normally with Cucumber it will run through whatever auto
 
 When I run Cucumbumbler with the "-generate_book --execute" arguments, it will generate the output as an HTML "Book" so it can be used as primary documentation as a "live, single source of truth, that is always synchronized with functional behavior. With the arguments provided above, Cucumbumbler, will also run the automated tests as well, providing an appendix with the results, linked to the text of the book that invoked it. 
  
-When I run Cucumbumbler with the "-execute_manual_steps" I will be prompted to perform those step manually. 
+When I run Cucumbumbler with the "-execute_manual" I will be prompted to perform those step manually. 
 
 Example
 <pre><code>
