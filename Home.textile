@@ -100,3 +100,4 @@ Happy Cucumbumbling!
 </code>
 </pre>
 
+NOTE! This is a work in progress. The development of Cucumbumbler is being driven by *itself* so please download the repository (NOT YET AVAILABLE) and read the instructions on how to run it against it's own feature files, generating "The Book of Cucumumbler" and tests.  
