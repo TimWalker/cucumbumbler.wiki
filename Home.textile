@@ -1,8 +1,8 @@
 **Welcome to the cucumbumbler wiki!**
-Cucumbumbler wraps your Cucumber feature files in an organization that allows them to "Create a Book" that is
-actually backed by live automation and manual testing. Cucumbumbler augments your agile processes in many ways, allowing Specification by Example (Behavior Driven Development, ATDD) to be used to specify all requirements of your system in a single, clear and consistent fashion available to all stakeholders. 
 
-Cucumbumbler allows you organize them in a rolled-up, single source of truth, that is always accurate and current as backed by the automated and manual testing required to "back" that state. 
+Cucumbumbler wraps your Cucumber feature files in an organization that allows them to "Create a Book" that is actually backed by live automation and manual testing. Cucumbumbler augments your agile processes in many ways, allowing Specification by Example (Behavior Driven Development, ATDD) to be used to specify all requirements of your system in a single, clear and consistent fashion available to all stakeholders. 
+
+Cucumbumbler allows you organize them (virtually) in a rolled-up, single source of truth, that is always accurate and current as backed by the automated and manual testing required to "back" that state. 
 
 This combination allows Cucumbumbler to produce an output that create "The Book of Your Organization of Project", that has the added benefit of providing a current status, and interacting with the system manually: exploratory or scripted or completely automated. 
 
