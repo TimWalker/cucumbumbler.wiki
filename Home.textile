@@ -71,40 +71,24 @@ Happy Cucumbumbling!
           Feature: Organize entire product or service as a "Book"
             As a test-first process implementing software (or hardware) in any industry 
             I'd like to organize a single source-of-truth in a "book" format using executable specifications
-            So that I have a single, transparent, reference to the software endeavour
-            Example:
-                Feature: Express Gherkin files as HTML representing a "Book"  
-                Given the following directory structure "./mybusiness/welcome.feature"
-                And "./mybusiness/chapter_1_about.feature"
-                And there are cucumber feature files in each folder for "My Exeutable Book" 
-                When I run "make a book"
-                Then the following output is generated showing status of tests
-                <""">
-                <html>
-                   <h1>Welcome to My Executable Book"<h2>
-                   <p>This is the book of Cucumbumbler! Welcome. 
-                   <br>In it we hope to introduce you to the world of possibilities, 
-                   ...the world of executable specifications.
-                   <p>
-                   <h2>Chapter 1. About Cucumbumbler</h2>
-                   <p>
-                   The craft of "specification by example" or BDD, has transformed the way we think about
-                   and craft software. By creating specifications using concrete examples, we create 
-                   specifications that have the potential of being directly executable. This has the advantage 
-                   of forcing clear understanding and reduced ambiguity while supporting collaboration between
-                   customers, developers and testers. 
-                   <p>
-                   By wrapping this functionality in Cucumbumbler, we can create a true single source-of-truth
-                   in just about any domain that serves as its primary, always current status (backed by executed
-                   tests). This can be read and understood by all stakeholders in a project including the 
-                   business, users, development, support teams, etc. 
-                <html>
-          <""">
+            So that I have a single, transparent, reference to the software endeavor
+                               
+            Scenario: Generate a book 
+               Given there are feature files present
+               When I run "make a book"
+               Then an HTML book is generated that has test results 
 
           Feature: Manual test execution of Cucumber feature files
             As an agile test manager maintaining automated and manual usage scenarios
             I'd like to maintain one set of test definitions/requirements
-            So that I can manage a test suite consisting of manual and automated tests in the same process methodology
+            So that I can manage a test suite consisting of manual and automated tests in the same process 
+methodology
+            
+            Scenario: Run a manual test
+              Given there are feature files present
+              When I run "manual testing"
+              Then Cucumbumbler interacts with a human to manually run tests
+           
 </code>
 </pre>
 
