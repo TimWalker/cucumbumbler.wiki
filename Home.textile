@@ -1,6 +1,10 @@
 **Welcome to the cucumbumbler wiki!**
 
-Cucumbumbler wraps and combines your Cucumber feature files, as well information in other forms, in a way that allows them to "Generate a Book", that is factually backed by live automation and manual testing, and which serves as the primary specification of your system. With Cucumbumbler, the "book" itself can be executed ensuring desired behavior that is always current with the documentation describing it.  
+To Cucumbumble means to Bumble your Cucumber files. 
+
+To Bumble your Cucumber means you want to manage Cucumber to provide full application life cycle Specifications, including the aggregation of them, to specify all aspects of the system, for example, in all the testing quadrants, including: manual testing, functional, non-functional and integration with static code analysis
+
+Cucumbumbler wraps and combines your Cucumber feature files, as well information in other forms, in a way that allows it to "Generate a Book", that is factually backed by live automation and manual testing, and which serves as the primary specification of your system. With Cucumbumbler, the "book" itself can be executed ensuring desired behavior that is always current with the documentation describing it.  
 
 Cucumbumbler can drive manual and exploratory testing from any set of Cucumber features and can store results in traditional testing tools as well. 
 
